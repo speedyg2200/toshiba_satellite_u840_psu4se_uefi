@@ -31,6 +31,6 @@ Put bios.bin in the same directory as patch_bios.bin and run:
 The script will output patched_bios.bin if it succeeds.
 And finally, flash it with:
 
-`fptw64.exe -bios -f bios.bin`
+`fptw64.exe -bios -f patched_bios.bin`
 
 Reboot, press F2 at startup to enter the BIOS, go to Advanced --> System Configuration and change the boot mode to UEFI and you're good to go.
