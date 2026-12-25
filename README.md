@@ -20,7 +20,7 @@ After fixing this, another problem came up, it would erase any boot entry at sta
 
 `patch_bios.py` solves all the issues mentioned earlier, and unhides the "Boot Mode" selection in the BIOS.
 First of all, download and unzip fptw64 from [here](https://github.com/speedyg2200/toshiba_satellite_u840_psu4se_uefi/raw/refs/heads/main/Flash%20Programming%20Tool.zip)
-Dump your current BIOS with:
+and dump your current BIOS with:
 
 `fptw64.exe -bios -d bios.bin`
 
